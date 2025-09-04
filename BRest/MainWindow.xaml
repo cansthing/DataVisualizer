@@ -1,0 +1,32 @@
+﻿<ui:FluentWindow x:Class="BRest.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:BRest"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800"
+        xmlns:ui="http://schemas.lepo.co/wpfui/2022/xaml"
+                 WindowCornerPreference="Round">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+        <ui:TitleBar Title="WPF UI" Grid.Row="0"/>
+            <ui:Card Margin="8" Grid.Row="1">
+                <ui:Button Content="Json öffnen" Icon="{ui:SymbolIcon FolderOpen24}" Name="btn_openFileDialog" Click="btn_openFileDialog_Click"/>
+            </ui:Card>
+        <ui:Card Margin="8" Grid.Row="2"
+                             VerticalAlignment="Stretch">
+            <ui:DataGrid Name="dg_people"
+                            AutoGenerateColumns="True"
+                            IsReadOnly="True"
+                            HorizontalScrollBarVisibility="Auto"
+                            VerticalScrollBarVisibility="Auto">
+
+            </ui:DataGrid>
+        </ui:Card>
+    </Grid>
+</ui:FluentWindow>
